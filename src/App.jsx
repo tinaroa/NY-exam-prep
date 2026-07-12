@@ -311,6 +311,17 @@ function AccessGate({onUnlock}){
         </button>
         {err&&<p style={{color:C.red,fontSize:13,marginTop:8}}>Invalid code — try again</p>}
         <p style={{color:C.muted,fontSize:12,marginTop:20}}>Salesperson & Broker Exam Coverage</p>
+        <div style={{marginTop:20,paddingTop:20,borderTop:`1px solid ${C.border}`}}>
+          <p style={{color:C.muted,fontSize:13,marginBottom:12}}>Don't have an access code?</p>
+          <a
+            href="https://buy.stripe.com/14AdR98Ns7XOce93wRa3u00"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{display:"block",width:"100%",boxSizing:"border-box",padding:"12px",background:"transparent",color:C.gold,border:`1px solid ${C.gold}`,borderRadius:8,fontSize:14,fontWeight:700,textAlign:"center",textDecoration:"none",fontFamily:"Georgia,serif"}}
+          >
+            Get Access — $37 →
+          </a>
+        </div>
       </div>
     </div>
   );
