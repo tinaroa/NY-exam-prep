@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const VALID_CODE = "PASSNY2025";
+const VALID_CODE = "PASSNY2026";
 
 const C = {
   bg:"#0F0F0F",card:"#1A1A1A",border:"#2A2A2A",
